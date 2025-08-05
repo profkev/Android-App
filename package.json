@@ -10,11 +10,14 @@
     "type-check": "vue-tsc --noEmit"
   },
   "dependencies": {
-    "vue": "^3.4.0",
-    "vue-router": "^4.2.0",
+    "@capacitor/android": "^7.4.2",
+    "@capacitor/cli": "^7.4.2",
+    "@capacitor/core": "^7.4.2",
     "axios": "^1.6.0",
     "pinia": "^2.1.0",
-    "vue-i18n": "^9.8.0"
+    "vue": "^3.4.0",
+    "vue-i18n": "^9.8.0",
+    "vue-router": "^4.2.0"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",
